@@ -12,6 +12,17 @@ bob # a name
 
 # S-expressions and Sweet-expressions
 
+S-expressions are how you call functions in Railgun. Also called Seqs, They contains a list of expressions between the parenthesis. The first item in the Seq is the function to be called: the items after the first are the arguments passed to the function.
+
+To preserve Seq as it is - that is, to prevent a function call, you can use the "quote", a single `'`, to get the Seq as it is.
+
+```rg
+⚡ (double 12) 
+24
+⚡ '(double 12) 
+(double 12)
+```
+
 Railgun reader is special, compared to readers in other Lisps: Railgun supports Sweet-expressions, which allow S-expressions to be written without outer parentheses by inferring them from indentations, similar to a language like Python. This follows a few rules:
 
 1. Each newline with same indentation, it is considered a separate list.
@@ -31,7 +42,7 @@ is equivalent of
 in other Lisps.
 
 In addition, there are also List literals, which are backed by array-like lists:
-```
+```rg
 [1 2 3]
 [3.5 "Lists can be heterogenous", true]
 ```
