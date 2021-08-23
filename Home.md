@@ -1,0 +1,1 @@
+Railgun is a language in the Lisp family, that is designed for ease of use by humans. It runs on the .NET ecosystem, giving you the full power of libraries written in C# and F#
