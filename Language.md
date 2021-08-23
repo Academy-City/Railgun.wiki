@@ -17,10 +17,10 @@ S-expressions are how you call functions in Railgun. Also called Seqs, They cont
 To preserve Seq as it is - that is, to prevent a function call, you can use the "quote", a single `'`, to get the Seq as it is.
 
 ```rg
-⚡ (double 12) 
-24
-⚡ '(double 12) 
-(double 12)
+⚡ (double (triple 3))
+18
+⚡ '(double (triple 3)) 
+(double (triple 3))
 ```
 
 Railgun reader is special, compared to readers in other Lisps: Railgun supports Sweet-expressions, which allow S-expressions to be written without outer parentheses by inferring them from indentations, similar to a language like Python. This follows a few rules:
