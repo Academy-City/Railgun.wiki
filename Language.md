@@ -29,3 +29,9 @@ is equivalent of
   (* 2 3))
 ```
 in other Lisps.
+
+In addition, there are also List literals, which are backed by array-like lists:
+```
+[1 2 3]
+[3.5 "Lists can be heterogenous", true]
+```
